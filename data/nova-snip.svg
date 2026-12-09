@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2b6ff2"/>
+      <stop offset="1" stop-color="#7a3df0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#bg)"/>
+  <!-- уголки рамки выделения -->
+  <g fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-opacity="0.9">
+    <path d="M11 20 V11 H20"/>
+    <path d="M44 11 H53 V20"/>
+    <path d="M53 44 V53 H44"/>
+    <path d="M20 53 H11 V44"/>
+  </g>
+  <!-- вспышка новой звезды -->
+  <circle cx="32" cy="32" r="15" fill="url(#glow)"/>
+  <path d="M32 15 C33.6 26 38 30.4 49 32 C38 33.6 33.6 38 32 49 C30.4 38 26 33.6 15 32 C26 30.4 30.4 26 32 15 Z" fill="#ffffff"/>
+  <circle cx="44.5" cy="19.5" r="2" fill="#ffffff" fill-opacity="0.85"/>
+</svg>

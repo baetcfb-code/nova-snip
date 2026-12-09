@@ -1,0 +1,24 @@
+[Desktop Entry]
+Type=Application
+Name=Nova Snip
+GenericName=Снимки и запись экрана
+Comment=Бесплатная программа с открытым исходным кодом: снимки экрана с пометками, распознавание текста и запись видео
+Exec=@BIN@
+Icon=nova-snip
+Terminal=false
+Categories=Graphics;
+Keywords=screenshot;snip;nova;скриншот;снимок;ножницы;запись экрана;
+StartupWMClass=nova-snip
+Actions=Snip;Record;Settings;
+
+[Desktop Action Snip]
+Name=Новый снимок
+Exec=@BIN@ --snip
+
+[Desktop Action Record]
+Name=Запись экрана
+Exec=@BIN@ --record
+
+[Desktop Action Settings]
+Name=Параметры
+Exec=@BIN@ --settings
